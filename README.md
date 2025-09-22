@@ -88,24 +88,24 @@ It creates **institution-specific documents** (World Bank, EU, USAID, etc.) in m
     <tbody>
         <tr>
             <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/37ff54bc-357a-42e5-ad71-3b0dc533b72e" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
             <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/706fe8a7-8e17-4533-8c22-a0ecda979dd6" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
         </tr>
         <tr>
             <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/2f514cea-00d3-441e-86e8-bd1ddb5e4a2b" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
             <td>
-                <video src=" " controls preload>
+                <video src="https://github.com/user-attachments/assets/56ab8667-715a-4e90-8b3d-5d045ee670c4" controls preload>
                     Your browser does not support the video tag.
                 </video>
             </td>
